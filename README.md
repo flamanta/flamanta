@@ -5,7 +5,7 @@ I make small tools and resources for mapping, studying and blogging.
 💬 Ask me about anything under the sun!
  
 #### 📍 Geospatial
-- **[sg-streetpoints](https://github.com/flamanta/sg-streetpoints)**: interactive web map of Singapore's lamp posts and bus stops from data.gov.sg, refreshed monthly. [**Open the map →**](https://flamanta.github.io/sg-streetpoints/)
+- **[sg-streetpoints](https://github.com/flamanta/sg-streetpoints)**: interactive web map of Singapore's street points from data.gov.sg, refreshed monthly. [**Open the map →**](https://flamanta.github.io/sg-streetpoints/)
 - **[sg-nearest-sirent](https://github.com/flamanta/sg-nearest-sirent)**: find the nearest SiReNT GNSS reference station to any coordinate in Singapore, with geodesic distance and bearing. [**Open the calculator →**](https://flamanta.github.io/sg-nearest-sirent/)
  
 #### 📐 Study-related
